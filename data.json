@@ -183,12 +183,36 @@
     "id": 16,
     "barcode": "4580736408029",
     "brand": "Furyu(景品)",
-    "name": "初音未來 nazoQ 迷你泡麵蓋公仔 櫻未來 一中盒6入",
-    "preorder_price": 1530,
+    "name": "初音未來 nazoQ 迷你泡麵蓋公仔 櫻未來 (全6種)",
+    "preorder_price": 260,
     "release_date": "2027年5月",
     "close_date": "12/29",
     "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
     "img_subpath": "Furyu景品/4580736408029.webp",
     "thumb_b64": "data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAADwCACdASosACwAPzGAuVcupyUjrjQLMdAmCWgAygMyveMmtuq4hYPSceXLWcXErB+le8RpZgzSY+Dii8oAcPIp7uVrqHbhGps3QBLpoVX5wAD+8BZldR8uepC51P3BzoJXdOHpDBPcU5Rwh55nHWiMfESQJvc77izlVvBMUFxpomeWl/HTd5BVeYoWTiBfh1XJKp3prDu7Ib9vKlZkXPkrpXDpWMLVeAP54ceveAty2jaKJHKW8KiZd8neInEMaIRfdvZmhOGdGWZJIUJcySqM9h8WBXrd2LUyTOicjXzRU0zJrRXEB+HVGVtqnQkyRlRP1nFtTN6sd2FhWczYQtlkoODjc1gOTEqL34zlIJwuBSyDUsF2FFdNDduSdkmeSFjqwXZ+N38rN7e+5LSuufrlDm3QB9EjftYvCRc5gghIyY7LXSRPZqpaUN/+y+Bc33FBh2z03aBWgNfBsT6PfiNOld18NJ8Hef87UADbfSY4qX1FoAA="
+  },
+  {
+    "id": 17,
+    "barcode": "4570229460641",
+    "brand": "Furyu(景品)",
+    "name": "FAIRY TAIL魔導少年 百年任務 BiCute Pure公仔 露西·哈特菲利亞",
+    "preorder_price": 500,
+    "release_date": "2027年5月",
+    "close_date": "12/29",
+    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
+    "img_subpath": "Furyu景品/4570229460641.webp",
+    "thumb_b64": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4IEYBAABQCQCdASosACwAPzGGtlKuqaUiqrquqdAmCWgAuzPujlTJni0h4tti4DuKer3WLM0HTtf9hei9xM4g5MSGOpK+o81S3BY3TCIE7NsopMojpxIfgAD+xxYgwjbN/jjzExdAEpZNkxRKXDCKA3LWUWrBigYLiyQbCjNvlJcozAasCzqqIf5fOZEPEVLeOYPaLKbzpt+Uo6WMwWSVx87yUX5sRBCdPkCG7dWnBe3pUQPnzbSQvu+gdgqDiJa1IoBrgu3xxcFEtQObV5fqIDNpfL2azEoah9uYucApvBkt3xIRngp26XyETE1B7TDTe7wmlhY1kqQvfl8wImj85NInrM080hMqD7yeBQz5R4eJ91rqVwDP0JAllmeydcpYFJqAg0EdZQKV3gKdxMSM5YfqhwGcb8mKqlISHWuCXHwvS0Qvx02MyBPAAA=="
+  },
+  {
+    "id": 18,
+    "barcode": "4570229460689",
+    "brand": "Furyu(景品)",
+    "name": "犬夜叉 Muchute公仔 殺生丸",
+    "preorder_price": 500,
+    "release_date": "2027年5月",
+    "close_date": "12/29",
+    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
+    "img_subpath": "Furyu景品/4570229460689.webp",
+    "thumb_b64": "data:image/webp;base64,UklGRn4BAABXRUJQVlA4IHIBAAAQCQCdASosACwAPzGEt1SuqCUjLjgLMdAmCWgAvvQ/B2gtQdprXUfJnbgdnHrcNNo84HfHEVV7IJTChww95y/TTy7bXGfLbD4lnsAlWgCUSgAA/ukGXYlhYJj27sc+RLCtbPsA5M/Ulf0TnitkR4SnK4uHV8O7PNHpGklKjhX5Rm7eFbu9yyNBXtynQlejPXkY6rNYj/hMG9xDwiQA7+ZjDax5yecPwA8TVIZBw0lrPKB1RQb3oJW7jZjlaR4puH07ZfCRBcFvqgxNkoOj9A2eZZCY7re1qjlG/V/uqiwhVBNsb0TgiNXyTAUIu4ArOXHVEwx3/cED27sDPQEm8d/Q3PkmZp6ALGPubbQ2ejAZPvMuazuT1TLYUVOWun/sxk2HJ7uNi5kNg/Ht+QZleatb0dFcaIoBru5j19NTrP21e29Bzpj2LkNPuw6YWq5yS78RGw8cQ/w154GWYGHacJbkIrMl+OuInQCmwoGScSOjBwAA"
   }
 ]
