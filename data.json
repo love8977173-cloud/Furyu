@@ -181,18 +181,6 @@
   },
   {
     "id": 16,
-    "barcode": "4580736408029",
-    "brand": "Furyu(景品)",
-    "name": "初音未來 nazoQ 迷你泡麵蓋公仔 櫻未來 (全6種)",
-    "preorder_price": 260,
-    "release_date": "2027年5月",
-    "close_date": "12/29",
-    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
-    "img_subpath": "Furyu景品/4580736408029.webp",
-    "thumb_b64": "data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAADwCACdASosACwAPzGAuVcupyUjrjQLMdAmCWgAygMyveMmtuq4hYPSceXLWcXErB+le8RpZgzSY+Dii8oAcPIp7uVrqHbhGps3QBLpoVX5wAD+8BZldR8uepC51P3BzoJXdOHpDBPcU5Rwh55nHWiMfESQJvc77izlVvBMUFxpomeWl/HTd5BVeYoWTiBfh1XJKp3prDu7Ib9vKlZkXPkrpXDpWMLVeAP54ceveAty2jaKJHKW8KiZd8neInEMaIRfdvZmhOGdGWZJIUJcySqM9h8WBXrd2LUyTOicjXzRU0zJrRXEB+HVGVtqnQkyRlRP1nFtTN6sd2FhWczYQtlkoODjc1gOTEqL34zlIJwuBSyDUsF2FFdNDduSdkmeSFjqwXZ+N38rN7e+5LSuufrlDm3QB9EjftYvCRc5gghIyY7LXSRPZqpaUN/+y+Bc33FBh2z03aBWgNfBsT6PfiNOld18NJ8Hef87UADbfSY4qX1FoAA="
-  },
-  {
-    "id": 17,
     "barcode": "4570229460641",
     "brand": "Furyu(景品)",
     "name": "FAIRY TAIL魔導少年 百年任務 BiCute Pure公仔 露西·哈特菲利亞",
@@ -204,7 +192,7 @@
     "thumb_b64": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4IEYBAABQCQCdASosACwAPzGGtlKuqaUiqrquqdAmCWgAuzPujlTJni0h4tti4DuKer3WLM0HTtf9hei9xM4g5MSGOpK+o81S3BY3TCIE7NsopMojpxIfgAD+xxYgwjbN/jjzExdAEpZNkxRKXDCKA3LWUWrBigYLiyQbCjNvlJcozAasCzqqIf5fOZEPEVLeOYPaLKbzpt+Uo6WMwWSVx87yUX5sRBCdPkCG7dWnBe3pUQPnzbSQvu+gdgqDiJa1IoBrgu3xxcFEtQObV5fqIDNpfL2azEoah9uYucApvBkt3xIRngp26XyETE1B7TDTe7wmlhY1kqQvfl8wImj85NInrM080hMqD7yeBQz5R4eJ91rqVwDP0JAllmeydcpYFJqAg0EdZQKV3gKdxMSM5YfqhwGcb8mKqlISHWuCXHwvS0Qvx02MyBPAAA=="
   },
   {
-    "id": 18,
+    "id": 17,
     "barcode": "4570229460689",
     "brand": "Furyu(景品)",
     "name": "犬夜叉 Muchute公仔 殺生丸",
@@ -214,5 +202,41 @@
     "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
     "img_subpath": "Furyu景品/4570229460689.webp",
     "thumb_b64": "data:image/webp;base64,UklGRn4BAABXRUJQVlA4IHIBAAAQCQCdASosACwAPzGEt1SuqCUjLjgLMdAmCWgAvvQ/B2gtQdprXUfJnbgdnHrcNNo84HfHEVV7IJTChww95y/TTy7bXGfLbD4lnsAlWgCUSgAA/ukGXYlhYJj27sc+RLCtbPsA5M/Ulf0TnitkR4SnK4uHV8O7PNHpGklKjhX5Rm7eFbu9yyNBXtynQlejPXkY6rNYj/hMG9xDwiQA7+ZjDax5yecPwA8TVIZBw0lrPKB1RQb3oJW7jZjlaR4puH07ZfCRBcFvqgxNkoOj9A2eZZCY7re1qjlG/V/uqiwhVBNsb0TgiNXyTAUIu4ArOXHVEwx3/cED27sDPQEm8d/Q3PkmZp6ALGPubbQ2ejAZPvMuazuT1TLYUVOWun/sxk2HJ7uNi5kNg/Ht+QZleatb0dFcaIoBru5j19NTrP21e29Bzpj2LkNPuw6YWq5yS78RGw8cQ/w154GWYGHacJbkIrMl+OuInQCmwoGScSOjBwAA"
+  },
+  {
+    "id": 18,
+    "barcode": "4570229460634",
+    "brand": "Furyu(景品)",
+    "name": "Code Geass 反叛的魯路修 BiCute Pure公仔 紅月卡蓮",
+    "preorder_price": 500,
+    "release_date": "2027年5月",
+    "close_date": "12/29",
+    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
+    "img_subpath": "Furyu景品/4570229460634.webp",
+    "thumb_b64": "data:image/webp;base64,UklGRkABAABXRUJQVlA4IDQBAAAwCACdASosACwAPx14rVKtJ6QitVqtUaAjiWgAvsB3VwTU3OcyCelBev/jcowVVEahJb/d0T0qf/7QDnhs/FEYvP1nFjv+1NoEQAD+8UJBtShvl4Lmzzi0taZ/rlqEjxFRVwEnP1zfxFpfTgsIEu+Md9WnrgYuf5cM2EGi/N02QolHm2x/37u4NR3fJYZqMjIuNTgl3F5I9LjAAlMteUL/kQ7Xl0aRMfqCM1fxS23u4Qe/iBwl0cYq7E0OGrUDZ/9Qe0evCqYBOE+BTRdS1KoZl21237P4vd5OE0OYupi9kCAGffqJ0yLI+3omPdHC3TIWFl90p9iQApqpRTL7fU1pHgSF4FD6ZcwIigOdfD0TxWkSZCYqA8Ia9F5GQh/P1Bd8L07NOpR2zMzmMddeIi2qQAAAAA=="
+  },
+  {
+    "id": 19,
+    "barcode": "4570229461594",
+    "brand": "Furyu(景品)",
+    "name": "我的英雄學院：YOURE NEXT Trio-Try-iT公仔 綠谷出久 (再販)",
+    "preorder_price": 500,
+    "release_date": "2027年5月",
+    "close_date": "12/29",
+    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
+    "img_subpath": "Furyu景品/4570229461594.webp",
+    "thumb_b64": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAADwCACdASosACwAPzGGuFUuqKUjKqqp0CYJbAC1G2l9trdhcGfPf6vRxhH1TCuEkjJ0eASxSJyqDeBLKzw1Akn/HYQPn1Q7go1K0I23TGzL4AD+kWsZadIzkqlUy3EAlrVxEt1u8WcJSPnS6PXF8fH1JoTCl43Lf0c9LHcd0j/0yrfsxG/0fMoYkLKJ5BlpB/NjCKpUzsXLaaP5OyxfFbrbXOf5h78UPgFIMwROrZhg7ry5b5/73LA/ImbAm49WQUSkGhYyJxT0fV9LElQa+9mDGYo5xfEQYcA+YjJ9hb1fb2fvK5DZuMZPklFMmpVkBUkQEnpHnzrySJoyh/5qMPQoYEpH7sSNJOy1J0/vLQJng+0hRzfYNpbxJNtG02dPFAfTm1re75FJEvimyOcsZAjF6CVdaHND0z/c2aqhgXsg4HLcW1q7I2WgtFLUSBwwVinXQNMT41luo13Vte6QwAAA"
+  },
+  {
+    "id": 20,
+    "barcode": "4570229461600",
+    "brand": "Furyu(景品)",
+    "name": "我的英雄學院：YOURE NEXT Trio-Try-iT公仔 爆豪勝己 (再販)",
+    "preorder_price": 500,
+    "release_date": "2027年5月",
+    "close_date": "12/29",
+    "subtitle": "預購商品皆可能遇到砍單，請理性訂購。",
+    "img_subpath": "Furyu景品/4570229461600.webp",
+    "thumb_b64": "data:image/webp;base64,UklGRn4BAABXRUJQVlA4IHIBAAAQCQCdASosACwAPzGKuVauqSUjpyyR0CYJagC2+/eO7kW9CD6wcBO5XCqIaqF+h0UH+XLBsGLnQIN/oMssRLvu2fKy7saVDZT8rihufwTFyQgA/Nk2F19l5WItS7f4saY9G23qWVETfOgcge4t7hLB7urvr6JXTHanpDvvD/Xr+++y96cCnRtZDLVZr3uvebbV92/dZUPhQJz+2DdZdRSkIQ4ONmW8W+dMnIqq51pCUX8Kj8FVis1K+qN86IuafzlfiREBYY96bX+g9XeBnnJfYc7XaMEtLsb+RUFW05IuUbnjlFInxFiaI2Njc5g01cH/JqQ6hx89rorwo6JLSEs8Sk+EVZrKsmHgnulBwY4HESYZErQ3n2k97tn4nPueItKQVn+j0/CLUyywReMubZrP2hx7oCrCWcbFOr42YENiByuAs/As0eVMxN9hoQeywwRajacmSL/RVQlNZxfUE0QoyPydB4cqwCCCHCmSOuHAAAAA"
   }
 ]
